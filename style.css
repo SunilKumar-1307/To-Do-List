@@ -1,0 +1,14 @@
+.header{
+    width: 350px;
+    height: 40px;
+    background: radial-gradient(#1BFFFF, #0000FF);
+    color: white;
+}
+.content{
+    width: 350px;
+    background: radial-gradient(pink,red);
+}
+button{
+    background-color: blue;
+    color: white;;
+}
